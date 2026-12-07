@@ -1,0 +1,6 @@
+{
+  "name": "StrideLab 3D Sneaker Studio",
+  "description": "Interactive Three.js 3D sneaker studio with full mouse control, per-part inspection, exploded view, and material customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
